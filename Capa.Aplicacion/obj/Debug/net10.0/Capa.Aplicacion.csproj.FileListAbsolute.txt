@@ -1,0 +1,15 @@
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.csproj.AssemblyReference.cache
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.AssemblyInfoInputs.cache
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.AssemblyInfo.cs
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.csproj.CoreCompileInputs.cache
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\bin\Debug\net10.0\Capa.Aplicacion.deps.json
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\bin\Debug\net10.0\Capa.Aplicacion.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\bin\Debug\net10.0\Capa.Aplicacion.pdb
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\bin\Debug\net10.0\Capa.Dominio.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\bin\Debug\net10.0\Capa.Dominio.pdb
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Apl.63175A54.Up2Date
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\refint\Capa.Aplicacion.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\Capa.Aplicacion.pdb
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Aplicacion\obj\Debug\net10.0\ref\Capa.Aplicacion.dll

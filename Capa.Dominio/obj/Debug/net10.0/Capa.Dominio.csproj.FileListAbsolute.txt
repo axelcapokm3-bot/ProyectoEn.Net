@@ -1,0 +1,11 @@
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\bin\Debug\net10.0\Capa.Dominio.deps.json
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\bin\Debug\net10.0\Capa.Dominio.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\bin\Debug\net10.0\Capa.Dominio.pdb
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\Capa.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\Capa.Dominio.AssemblyInfoInputs.cache
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\Capa.Dominio.AssemblyInfo.cs
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\Capa.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\Capa.Dominio.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\refint\Capa.Dominio.dll
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\Capa.Dominio.pdb
+C:\Users\Axel\Documents\PruebaCompilador\Capa.Dominio\obj\Debug\net10.0\ref\Capa.Dominio.dll
